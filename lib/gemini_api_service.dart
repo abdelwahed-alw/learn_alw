@@ -225,7 +225,7 @@ class GrammarFeedback {
 // ─── Service ──────────────────────────────────────────────────────────────────
 
 class GeminiApiService {
-  static const String _modelName = 'gemini-3.5-flash-lite';
+  static const String _modelName = 'gemini-helium';
   static const Duration _timeout = Duration(seconds: 30);
 
   static const int _maxRetries = 3;
